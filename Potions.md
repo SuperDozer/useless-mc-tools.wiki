@@ -1,4 +1,4 @@
-##  1. Bottle of Blood
+##  Bottle of Blood
 
 It is the base potion of the game. Applies debuffs as well as regen.
 
@@ -7,7 +7,7 @@ It is the base potion of the game. Applies debuffs as well as regen.
 
 
 
-## 2. Potion of Vampirism
+##  Potion of Vampirism
 
 
 It applies the vampirism effect as well as multiple buffs. Honey cures Vampirism while keeping the buffs.
