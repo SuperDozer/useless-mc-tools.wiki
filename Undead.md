@@ -1,0 +1,1 @@
+Undead makes you burn if you stand in direct sunlight, even with a helmet. It is a curse.
