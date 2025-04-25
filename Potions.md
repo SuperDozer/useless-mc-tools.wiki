@@ -28,3 +28,15 @@ It applies the Burning effect.
 
 
 
+## Potion of Undead
+
+
+
+It applies the Undead effect.
+
+
+![undead](https://github.com/user-attachments/assets/afb19fbc-eb09-478c-94c9-88e1ef025520)
+
+
+
+
