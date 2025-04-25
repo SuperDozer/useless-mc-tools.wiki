@@ -28,7 +28,7 @@ It applies the Burning effect.
 
 
 
-## Potion of Undead
+## Potion of Zombification
 
 
 
